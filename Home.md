@@ -1,1 +1,2 @@
-Welcome to Zanatciu Project work progress!
+# Welcome to Zanatciu Project!
+## Work Progress
