@@ -14,7 +14,7 @@ First Meeting
  
 
 Technically 
-*Build the modules for Android Client  in paper 
+* Build the modules for Android Client  in paper 
   1. User Interface Controller Classes Module 
   2. Tasks module
   3. JSON Facade Layer Module
@@ -47,7 +47,7 @@ Outside the Meetings
 * Read some of the lecture slides assigned as a task for every body by the team captain but with no benefit in personal understanding.
 * Insisted in separation of the roles in an adaptable way regarding group capabilities autonomous of the roles given as guide by the Professor but studying those roles and implement them in our style of working.
 
-*Gave the idea to separate roles on administrative and technical roles and implement the idea in project management until the end of project.
+* Gave the idea to separate roles on administrative and technical roles and implement the idea in project management until the end of project.
 
 * Became a Work Progress Manager(Administrative Role) and understood that it is my duty to evaluate the rhythm of the project administratively and technically.  
 
