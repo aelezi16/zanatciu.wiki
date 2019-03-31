@@ -1,0 +1,4 @@
+* Beauty 
+* Simplicity
+* Clarity
+* Naturally 
