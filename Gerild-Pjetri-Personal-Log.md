@@ -1,6 +1,6 @@
 
 ***
-### Week 4   =>   Date  25<sup>th</sup> March 2019 - 31<sup>th</sup> March 2019
+### Week 4   =>   Date     25<sup>th</sup> March 2019 - 31<sup>th</sup> March 2019
 
 First Meeting
 * I offered a new meeting schedule which was accepted by the group : to meet 3 times in a week in order to increase the rhythm of the work.
