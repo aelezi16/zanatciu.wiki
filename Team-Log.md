@@ -1,2 +1,84 @@
 # Welcome to Zanatciu Project!
 ## Work Progress
+
+***
+### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
+
+
+
+***
+### Week 4   =>   Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
+
+First Meeting
+* I offered a new meeting schedule which was accepted by the group : to meet 3 times in a week in order to increase the rhythm of the work.
+
+* Learned about and actually have knowledge on platforms which can build native applications at the same time for both iOS and Android (Flutter framework,React Native) and discussed that knowledge with the group.
+
+* Assigned task for 1)sketches, 2)user requirements ,3)system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi)
+
+* Working to improve the github management by creating a branch for every body in the group so 5 branches and the master branch (together 6) which is handled by Arbi Elezi because he is the Chief Officer of the technical part and can resolve issues with the merge operation.
+
+Outside the Meeting 
+* I transferred my personal notes from my notebook to the wiki pages in github.
+* Research options menus for android and other menus aiming future use for the app.
+* Bought the A1-A2 papers in order to make a big sketch for the groups by hand so to have a clear vision on the work flow.
+* Made some of the drawings at the big project together with Elisa and Albi Nikehasani.
+
+***
+### Week 3    =>   Dates   : 18<sup>th</sup> March 2019 - 24<sup>th</sup> March 2019
+
+First Meeting
+
+* Opened the github account.Accessed the github repository hosted in Arbi Elezi's account. Made my first commit regarding the first Meeting Report because we hadn't clearly started to apply the roles separated because as matter of fact as a task belongs to Elisa not to me. Did first tests on pushing and pulling different projects and our project too.
+
+* Due to conflicts inside the group and the decisions made to solve those conflicts my administrative role as a Work Progress Manager will be at the same time the role of the captain of the team.  
+
+* Build the structure of recording our personal logs for every one in the team.
+
+ 
+Technically 
+* Build the modules for Android Client  in paper 
+  1. User Interface Controller Classes Module 
+  2. Tasks module
+  3. JSON Facade Layer Module
+  4. Utility Module
+  5. User Interfaces Module (Resource module)
+Still working on each module structure
+  
+
+
+
+
+***
+
+### Week 2     =>   Dates  :   11<sup>th</sup> March 2019 - 17<sup>th</sup> March 2019
+
+First Meeting
+* During the project idea section for the project I gave the idea to make a Hairdresser Shop Management Service.
+* Influenced the group decision to build the application on Android Platform.
+
+Second Meeting
+
+* Started designing the workflow of the application by sketching the first draft of the app's user interfaces together with the group.Here I gave assistance in critiquing and reshaping the approach to reach clients and specifically make a sketching directly in user perspective.
+
+
+Outside the Meetings
+* Made some simple careless sketching on A4 papers so to gather ideas discussed in the second meeting in a more organized way. 
+
+* Learned GitHub usage
+
+* Read some of the lecture slides assigned as a task for every body by the team captain but with no benefit in personal understanding.
+* Insisted in separation of the roles in an adaptable way regarding group capabilities autonomous of the roles given as guide by the Professor but studying those roles and implement them in our style of working.
+
+* Gave the idea to separate roles on administrative and technical roles and implement the idea in project management until the end of project.
+
+* Became a Work Progress Manager(Administrative Role) and understood that it is my duty to evaluate the rhythm of the project administratively and technically.  
+
+***
+
+
+### Week 1     =>   Dates   :  4<sup>th</sup> March 2019 - 10<sup>th</sup> March 2019
+
+No Meeting. Groups not organized yet.
+No work or research done.
+
