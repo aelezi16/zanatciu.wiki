@@ -10,7 +10,7 @@ First Meeting
 
 * Build the structure of recording our personal logs for every one in the team.
 
-* Assigned task for 1(sketches, 1user requirements ,system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi)
+* Assigned task for 1)sketches, 2)user requirements ,3)system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi)
  
 
 Technically 
