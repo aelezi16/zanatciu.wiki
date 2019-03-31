@@ -26,4 +26,7 @@ Outside the Meetings
 
 ### Week 1
 
+No Meeting. Groups not organized yet.
+No work or research done.
+
 
