@@ -1,6 +1,6 @@
 
 ***
-### Week 4   =>   Date     25<sup>th</sup> March 2019 - 31<sup>th</sup> March 2019
+### Week 4   =>   Dates     25<sup>th</sup> March 2019 - 31<sup>th</sup> March 2019
 
 First Meeting
 * I offered a new meeting schedule which was accepted by the group : to meet 3 times in a week in order to increase the rhythm of the work.
@@ -18,7 +18,7 @@ Outside the Meeting
 * Made some of the drawings at the big project together with Elisa and Albi Nikehasani.
 
 ***
-### Week 3
+### Week 3    =>   Dates     18<sup>th</sup> March 2019 - 24<sup>th</sup> March 2019
 
 First Meeting
 
@@ -44,7 +44,7 @@ Still working on each module structure
 
 ***
 
-### Week 2
+### Week 2     =>   Dates     11<sup>th</sup> March 2019 - 17<sup>th</sup> March 2019
 
 First Meeting
 * During the project idea section for the project I gave the idea to make a Hairdresser Shop Management Service.
@@ -70,7 +70,7 @@ Outside the Meetings
 ***
 
 
-### Week 1
+### Week 1     =>   Dates     4<sup>th</sup> March 2019 - 10<sup>th</sup> March 2019
 
 No Meeting. Groups not organized yet.
 No work or research done.
