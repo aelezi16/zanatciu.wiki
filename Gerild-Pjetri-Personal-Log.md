@@ -13,7 +13,7 @@ First Meeting
 
 Outside the Meeting 
 * I transferred my personal notes from my notebook to the wiki pages in github.
-* Research options menus for android and other menus in order for future use in the app.
+* Research options menus for android and other menus aiming future use for the app.
 * Bought the A1-A2 papers in order to make a big sketch for the groups by hand so to have a clear vision on the work flow.
 * Made some of the drawings at the big project together with Elisa and Albi Nikehasani.
 
