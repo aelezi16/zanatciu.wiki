@@ -1,4 +1,7 @@
 * Beauty 
 * Simplicity
 * Clarity
-* Naturally 
+* Originality
+* Diversity
+
+ 
