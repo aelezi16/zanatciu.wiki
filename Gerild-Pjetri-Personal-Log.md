@@ -1,5 +1,23 @@
 
 ***
+### Week 4
+
+First Meeting
+* I offered a new meeting schedule which was accepted by the group : to meet 3 times in a week in order to increase the rhythm of the work.
+
+* Learned about and actually have knowledge on platforms which can build native applications at the same time for both iOS and Android (Flutter framework,React Native) and discussed that knowledge with the group.
+
+* Assigned task for 1)sketches, 2)user requirements ,3)system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi)
+
+* Working to improve the github management by creating a branch for every body in the group so 5 branches and the master branch (together 6) which is handled by Arbi Elezi because he is the Chief Officer of the technical part and can resolve issues with the merge operation.
+
+Outside the Meeting 
+* I transferred my personal notes from my notebook to the wiki pages in github.
+* Research options menus for android and other menus in order for future use in the app.
+* Bought the A1-A2 papers in order to make a big sketch for the groups by hand so to have a clear vision on the work flow.
+* Made some of the drawings at the big project together with Elisa and Albi Nikehasani.
+
+***
 ### Week 3
 
 First Meeting
@@ -10,9 +28,7 @@ First Meeting
 
 * Build the structure of recording our personal logs for every one in the team.
 
-* Assigned task for 1)sketches, 2)user requirements ,3)system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi)
  
-
 Technically 
 * Build the modules for Android Client  in paper 
   1. User Interface Controller Classes Module 
