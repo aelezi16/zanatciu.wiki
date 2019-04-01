@@ -1,14 +1,36 @@
 Week 1
 
 ***
-
 Nothing
 
-Week 2
+***
+## Week 2 Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
+***
+## First Meeting:
+*  I gave a project idea about "Taxi system platform"
+*  I suggested to develop the application in android platform.
+
+## Second Meeting:
+* I took notes  regarding the workflow  of the application because we made a first draft of user interfaces of the whole app.
+* Interface design : I sketched the menus that are going to be in the app.
+##  Outside the meetings:
+ 1. research about gson library.
+ 2. I learned git.
 
 ***
-Decided about project idea and I have read slides of the course to create an idea about how we are going to work during the semester for the project.
 
-Week 3
+ ##  Week 3 => Dates : 18th March 2019 - 24th March 2019
 ***
-I created an account in github and designed with the group the layouts for the android platform.
+## First meeting
+* I created the github account .Accessed the github repository hosted in Arbi Elezi's account. 
+Interface design:
+1. I researched different kind of menus in android for the next weeks implementation.
+
+***
+
+## Week 4 => Dates : 25th March 2019 - 31st March 2019
+
+***
+## First meeting:
+* I worked on user requirements  and use cases scenario together with the Gerild Pjetri .
+
