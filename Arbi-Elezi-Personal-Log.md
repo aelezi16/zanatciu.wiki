@@ -1,3 +1,33 @@
+<h1>Week5 => Dates: 1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019</h1>
+<p>Most probably will be absent.</p>
+<p>Waiting for the group to progress.</p>
+<p>Will have a meeting with Gerild.</p>
+<hr>
+<h1>Week4 => Dates : 25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019</h1>
+First Meeting:
+<li>Agreed with the structure proposed by Gerild.</li>
+<li>Took responsibility for Backend only, technically.</li>
+
+Outside the Meeting:
+<li>Requested from Gerild to re-sketch the whiteboard rough sketches, and add and remove things as he found necessary.</li>
+<li>Researched the security in Spring Security.(Still continues)</li>
+<li>Researched microservices with Spring-Boot</li>
+<li>Deciding the databases.(Two-> PostgreSQL, MongoDB)</li>
+<li>Deciding that the backend will be split in several microservices(sso, transactional, logger)</li>
+<hr>
+<h1>Week3 => Dates : 18<sup>th</sup> March 2019 - 24<sup>th</sup> March 2019</h1>
+First Meeting:
+<ul>
+<li>Opened a Github repository and registered all the group members as collaborators.</li>
+<li>Delegated every micromanagement task to Gerild.</li>
+</ul>
+Outside the  Meeting:
+<ul>
+<li>Build a sample Spring-Boot project.</li>
+<li>Studied authentication in Spring-Boot and how to resolve it for the project. </li>
+<li>Found the sso pattern. (Single Sign On), meaning that security(Authentication, Authorization) has its own microservice</li>
+</ul>
+<hr>
 <h1>Week2 => Dates : 11<sup>th</sup> March 2019 - 17<sup>th</sup> March 2019</h1>
 <p>
 First Meeting:
@@ -11,9 +41,9 @@ Second Meeting:
 <ul><li>Together with Gerild, started discussing on what functionalities the application would have, and started designing the first draft of the application.</li></ul>
 Outside the Meetings:
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>Made simple sketches of the application in the whiteboard</li>
+<li>Learned Git.</li>
+<li>Researched material about Spring-Boot.</li>
 </ul>
 </p>
 <hr>
