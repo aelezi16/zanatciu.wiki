@@ -32,7 +32,7 @@ Outside the  Meeting:
 <p>
 First Meeting:
 <ul>
-<li>During the project idea section for the project, I gave the idea to make a Job Seeker- Job Finder application named: Zanatciu, or a streaming app.</li>
+<li>During the project idea section for the project, I gave the idea to make a Job Seeker- Job Finder application named: Zanatciu.</li>
 <li>After discussing the ideas with the professor and then the group, this idea was chosen.</li>
 <li>Influenced the group to use Spring-Boot as a backend technology.</li>
 </ul>
