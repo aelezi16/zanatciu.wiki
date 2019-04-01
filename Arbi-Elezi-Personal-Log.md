@@ -7,7 +7,7 @@
 First Meeting:
 <li>Agreed with the structure proposed by Gerild.</li>
 <li>Took full responsibility for Backend, technically.</li>
-
+<br>
 Outside the Meeting:
 <li>Requested from Gerild to re-sketch the whiteboard rough sketches, and add and remove things as he found necessary.</li>
 <li>Researched the security in Spring Security.(Still continues)</li>
