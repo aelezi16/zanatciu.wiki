@@ -11,7 +11,7 @@ First Meeting
 
 * Learned about and actually have knowledge on platforms which can build native applications at the same time for both iOS and Android (Flutter framework,React Native) and discussed that knowledge with the group.
 
-* Assigned task for 1)sketches, 2)user requirements ,3)system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi)
+* Assigned tasks for 1)sketches, 2)user requirements ,3)system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi,myself)
 
 * Working to improve the github management by creating a branch for every body in the group so 5 branches and the master branch (together 6) which is handled by Arbi Elezi because he is the Chief Officer of the technical part and can resolve issues with the merge operation.
 
@@ -26,7 +26,7 @@ Outside the Meeting
 
 First Meeting
 
-* Opened the github account.Accessed the github repository hosted in Arbi Elezi's account. Made my first commit regarding the first Meeting Report because we hadn't clearly started to apply the roles separated because as matter of fact as a task belongs to Elisa not to me. Did first tests on pushing and pulling different projects and our project too.
+* Opened the github account.Accessed the github repository hosted in Arbi Elezi's account. Made my first commit regarding the first Meeting Report because we hadn't clearly started to apply the roles separated because as matter of fact as a task in the future weeks will be done by Elisa. Did first tests on pushing and pulling different projects and our project too.
 
 * Due to conflicts inside the group and the decisions made to solve those conflicts my administrative role as a Work Progress Manager will be at the same time the role of the captain of the team.  
 
