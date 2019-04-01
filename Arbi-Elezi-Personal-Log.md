@@ -6,7 +6,7 @@
 <h1>Week4 => Dates : 25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019</h1>
 First Meeting:
 <li>Agreed with the structure proposed by Gerild.</li>
-<li>Took responsibility for Backend only, technically.</li>
+<li>Took full responsibility for Backend, technically.</li>
 
 Outside the Meeting:
 <li>Requested from Gerild to re-sketch the whiteboard rough sketches, and add and remove things as he found necessary.</li>
