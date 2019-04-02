@@ -2,10 +2,12 @@
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
 
 * First Meeting (Monday Morning)
+
 I was assigned a sub task to draw the sketches which were previously built in a careless way.
 I separated them in A4 papers and drew them clearly and simple.  
 
 * Second Meeting (10:30 - 12:15) -official
+
 I uploaded sketches in GitHub Sketches remote folder. 
 I uploaded first requirement specification to First Draft Requirement Specification in GitHub. 
  
