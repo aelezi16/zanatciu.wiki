@@ -3,7 +3,7 @@
 
 * First Meeting (Monday Morning)
 
-I was assigned the sub task to create a user experience in Adobe Xd and to make good use in designing icons using dedicated software.
+I was assigned the sub task to create a user experience in Adobe Xd and to make good use in designing icons using dedicated software.(downloaded Adobe Xd and made practice with it)
  
 * Second Meeting (10:30 - 12:15) -official
 Absent
