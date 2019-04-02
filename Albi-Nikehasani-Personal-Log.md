@@ -1,13 +1,12 @@
 ***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
 
-* First Meeting (Monday Morning)
+First Meeting (Monday Morning)
 
-I was assigned the sub task to create a user experience in Adobe Xd and to make good use in designing icons using dedicated software.(downloaded Adobe Xd and made practice with it)
+* I was assigned the sub task to create a user experience in Adobe Xd and to make good use in designing icons using dedicated software.(downloaded Adobe Xd and made practice with it)
  
-* Second Meeting (10:30 - 12:15) -official
-
-Absent
+Second Meeting (10:30 - 12:15) -official
+* Absent
 
 Outside the Meetings
 
