@@ -2,12 +2,12 @@
 
 ***
 
-###  Week 5 => Dates : 1st April 2019 - 8th April 2019
+### Week 5 => Dates : 1st April 2019 - 8th April 2019
 
 ## First Meeting (Monday morning)
 I was assigned a sub task to formulate the functional requirements of the first draft and to contribute on the formulation of the whole documentation. (Finished the formulation of the functional requirements and send my work to Elisa because she is in charge of document handling role)
 
-## Second Meeting Official(Tuesday 10:30-12:15)
+## Second Meeting (Tuesday 10:30-12:15) -Official
 
 
 
