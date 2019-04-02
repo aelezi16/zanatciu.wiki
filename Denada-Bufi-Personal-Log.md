@@ -19,7 +19,7 @@ I was assigned a sub task to formulate the functional requirements of the first 
 
 ***
 
-## Week 4 => Dates : 25th March 2019 - 31st March 2019
+# Week 4 => Dates : 25th March 2019 - 31st March 2019
 
 
 ## First meeting:
@@ -28,7 +28,7 @@ I was assigned a sub task to formulate the functional requirements of the first 
 
 ***
 
-##  Week 3 => Dates : 18th March 2019 - 24th March 2019
+#  Week 3 => Dates : 18th March 2019 - 24th March 2019
 
 ## First meeting
 * I created the github account .Accessed the github repository hosted in Arbi Elezi's account. 
@@ -38,7 +38,7 @@ Interface design:
 ***
 
 
-## Week 2 Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
+# Week 2 Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
 
 ## First Meeting:
 *  I gave a project idea about "Taxi system platform"
@@ -53,7 +53,7 @@ Interface design:
 
 ***
 
-## Week 1=> Dates : 4th March 2019 - 10th March 2019
+# Week 1=> Dates : 4th March 2019 - 10th March 2019
 Nothing.No Meeting.
 
 ***
