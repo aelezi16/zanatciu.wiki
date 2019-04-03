@@ -16,7 +16,8 @@ Outside the Meetings
 ### Week 4   =>   Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
 
 First Meeting
-*Absent
+* Absent
+
 Outside the Meetings
 * Read  partially technologies like Spring Framework and Postgre.
 * Found a set of icons that the app is going to use in the future.
