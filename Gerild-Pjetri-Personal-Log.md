@@ -19,13 +19,28 @@
                                                                 4. Moduli Funksionalitete(Settings,Profile,Notification...
                                                                 5. Moduli Abonimet
 
-* **Second Meeting (Tuesday)-official**
-    
+* **Second Meeting (Tuesday 10:30-12:15)-official**
+Handed over the hard copy of first draft regarding requirements specification and sketches.
+Assigned tasks related to diagrams respectively:
+   1.Activity Diagram                Member Responsible => Gerild Pjetri
+   2.Use Case Diagram                Member Responsible => Gerild Pjetri
+   3.Interaction Overview Diagram    Member Responsible => Elisa Daka 
+   4.State Diagram                   Member Responsible => Elisa Daka
+   5.Sequence Diagram                Member Responsible => Elisa Daka
+   6.Class Diagram                   Member Responsible => Albi Nikehasani
+   7.Object Diagram                  Member Responsible => Denada Bufi
+   8.Component Diagrams              Member Responsible => Denada Bufi
+   9.Deployment Diagrams             Member Responsible => Gerild Pjetri
+   10.Data Flow Diagrams             Member Responsible => Arbi Elezi
+   11.Collaboration Diagrams         Member Responsible => Denada Bufi
+   12.ER Diagrams                    Member Responsible => Arbi Elezi
+   13.DB Schema Diagram              Member Responsible => Arbi Elezi
+   14.Timing Diagram                 Member Responsible => Albi Nikehasani  
 
 ***
 ### Week 4   =>   Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
 
-First Meeting
+**First Meeting**
 * I offered a new meeting schedule which was accepted by the group : to meet 3 times in a week in order to increase the rhythm of the work.
 
 * Learned about and actually have knowledge on platforms which can build native applications at the same time for both iOS and Android (Flutter framework,React Native) and discussed that knowledge with the group.
@@ -34,7 +49,7 @@ First Meeting
 
 * Working to improve the github management by creating a branch for every body in the group so 5 branches and the master branch (together 6) which is handled by Arbi Elezi because he is the Chief Officer of the technical part and can resolve issues with the merge operation.
 
-Outside the Meeting 
+ **Outside the Meeting** 
 * I transferred my personal notes from my notebook to the wiki pages in github.
 * Research options menus for android and other menus aiming future use for the app.
 * Bought the A1-A2 papers in order to make a big sketch for the groups by hand so to have a clear vision on the work flow.
