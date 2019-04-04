@@ -22,6 +22,7 @@
 * **Second Meeting (Tuesday 10:30-12:15)-official**
 Handed over the hard copy of first draft regarding requirements specification and sketches.
 Assigned tasks related to diagrams respectively:
+
    1.Activity Diagram                Member Responsible => Gerild Pjetri
    2.Use Case Diagram                Member Responsible => Gerild Pjetri
    3.Interaction Overview Diagram    Member Responsible => Elisa Daka 
