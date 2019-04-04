@@ -19,24 +19,41 @@
                                                                 4. Moduli Funksionalitete(Settings,Profile,Notification...
                                                                 5. Moduli Abonimet
 
-* **Second Meeting (Tuesday 10:30-12:15)-official**
+**Second Meeting (Tuesday 10:30-12:15)-official**
 * Handed over the hard copy of first draft regarding requirements specification and sketches.
 * Assigned tasks related to diagrams respectively:
 
    1.Activity Diagram                Member Responsible => Gerild Pjetri
+
    2.Use Case Diagram                Member Responsible => Gerild Pjetri
+
    3.Interaction Overview Diagram    Member Responsible => Elisa Daka 
+
    4.State Diagram                   Member Responsible => Elisa Daka
+
    5.Sequence Diagram                Member Responsible => Elisa Daka
+
    6.Class Diagram                   Member Responsible => Albi Nikehasani
+
    7.Object Diagram                  Member Responsible => Denada Bufi
+
    8.Component Diagrams              Member Responsible => Denada Bufi
+
    9.Deployment Diagrams             Member Responsible => Gerild Pjetri
+
    10.Data Flow Diagrams             Member Responsible => Arbi Elezi
+
    11.Collaboration Diagrams         Member Responsible => Denada Bufi
+
    12.ER Diagrams                    Member Responsible => Arbi Elezi
+
    13.DB Schema Diagram              Member Responsible => Arbi Elezi
-   14.Timing Diagram                 Member Responsible => Albi Nikehasani  
+
+   14.Timing Diagram                 Member Responsible => Albi Nikehasani
+  
+**Outside the Meetings**
+* 
+* 
 
 ***
 ### Week 4   =>   Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
