@@ -52,8 +52,7 @@
    14.Timing Diagram                 Member Responsible => Albi Nikehasani
   
 **Outside the Meetings**
-* 
-* 
+ 
 
 ***
 ### Week 4   =>   Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
