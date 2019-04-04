@@ -4,7 +4,7 @@
 * **Morning** => Meeting with Elisa and Denada. Assigned two sub tasks regarding sketches and functional requirements particularly to Elisa and Denada. Regulated rules on writing the personal logs each week about all the sub tasks and small contributions affecting the project on any way.
 * **Afternoon**=> Meeting with Albi and assigned a sub task on building a user experience in Adobe Xd and to deal with the icons of the app. 
 * **Evening** => Meeting with Arbi. Related to major tasks we decided to build the structure on both client side and back end side by applying  Domain Driven Design technique on modules of the app. 
-  Personal Contribution:
+  Personal Contribution
       Client Side Technically: 
 
                                           1. DTO(Data Transfer Object )                            
