@@ -1,7 +1,25 @@
 ***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
+* **First Meeting(Monday)**
+ **Morning** => Meeting with Elisa and Denada. Assigned two sub tasks regarding sketches and functional requirements particularly to Elisa and Denada. Regulated rules on writing the personal logs each week about all the sub tasks and small contributions affecting the project on any way.
+ **Afternoon**=> Meeting with Albi and assigned a sub task on building a user experience in Adobe Xd and to deal with the icons of the app. 
+ **Evening** => Meeting with Arbi. Related to major tasks we decided to build the structure on both client side and back end side by applying  Domain Driven Design technique on modules of the app. 
+  Personal Contribution:
+      Client Side Technically: 
+                                            1. DTO(Data Transfer Object )                            
+                                            2. ViewModels
+         Major Module Element Structure=>   3. JsonBluePrintLayer
+                                            4. User Interface
+                                            5. Utilities
 
+                                                                1. Moduli kryesor "Kreu"
+       Major Modules Dividing the logic of the app client side=>2. Moduli Sherbimet e Mia  
+                                                                3. Moduli Punet e Mia
+                                                                4. Moduli Funksionalitete(Settings,Profile,Notification...
+                                                                5. Moduli Abonimet
 
+* **Second Meeting (Tuesday)-official**
+    
 
 ***
 ### Week 4   =>   Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
