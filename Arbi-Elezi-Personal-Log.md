@@ -1,7 +1,13 @@
+<h1>Week6 => Dates: 8<sup>th</sup>April 2019 - 15<sup> th </sup> April 2019 </h1>
+<div>
+
+<br><br>
+</div>
+<hr>
 <h1>Week5 => Dates: 1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019</h1>
-<p>Most probably will be absent.</p>
-<p>Waiting for the group to progress.</p>
-<p>Will have a meeting with Gerild.</p>
+<p>Build the structure of backend.</p>
+<p>Studied how to implement Real-Time communication.</p>
+<p>Had meeting with Gerild.</p>
 <hr>
 <h1>Week4 => Dates : 25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019</h1>
 First Meeting:
