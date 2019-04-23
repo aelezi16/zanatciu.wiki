@@ -1,4 +1,19 @@
 ***
+### Week 8  =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>th</sup> April 2019
+
+***
+### Week 7  =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>th</sup> April 2019
+
+***
+### Week 6   =>   Dates   :  8<sup>st</sup> April 2019 - 14<sup>th</sup> April 2019
+
+**First Meeting (Tuesday 10:30-12:15)-official**
+
+**Outside the Meetings**
+
+
+
+***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
 **First Meeting(Monday)**
 * **Morning** => Meeting with Elisa and Denada. Assigned two sub tasks regarding sketches and functional requirements particularly to Elisa and Denada. Regulated rules on writing the personal logs each week about all the sub tasks and small contributions affecting the project on any way.
