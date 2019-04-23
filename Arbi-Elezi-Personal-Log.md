@@ -1,6 +1,13 @@
 <h1>Week6 => Dates: 8<sup>th</sup>April 2019 - 15<sup> th </sup> April 2019 </h1>
 <div>
-
+<li> Have build class-diagrams. </li>
+<li> Have made a rough outline of Component-Diagram </li>
+<li> Have used class-diagram for ERD, because the system will be in MongoDB </li>
+<li> Have studied Real-Time communication between Front-End/Backend and Found three solutions:
+<li> Long Polling </li>
+<li> Websockets with STOMP protocol </li>
+<li> Server-Sent-Events (Push Notifications) </li>
+</li>
 <br><br>
 </div>
 <hr>
