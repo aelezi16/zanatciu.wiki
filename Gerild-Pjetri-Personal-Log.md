@@ -1,16 +1,21 @@
 ***
-### Week 8  =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>th</sup> April 2019
+### Week 8  =>   Dates   :  22<sup>st</sup> April 2019 - 28<sup>th</sup> April 2019
 
 ***
 ### Week 7  =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>th</sup> April 2019
+Midterm Week.
+No work done.
 
 ***
 ### Week 6   =>   Dates   :  8<sup>st</sup> April 2019 - 14<sup>th</sup> April 2019
 
 **First Meeting (Tuesday 10:30-12:15)-official**
+* Examined frontend module structure
+* Build Activity Diagrams and Case Diagrams on draw.io
+* Worked on Specification Documentation
 
 **Outside the Meetings**
-
+* Studied Screen Compatibility for android devices.  
 
 
 ***
