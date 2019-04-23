@@ -1,5 +1,10 @@
 ***
-### Week 6   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
+### Week 7   =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>th</sup> April 2019
+
+Midterm week, no work done.
+
+***
+### Week 6   =>   Dates   :  8<sup>st</sup> April 2019 - 14<sup>th</sup> April 2019
 
 Studied front end module structure
 Practiced in drow.io to build state, sequence and interaction overview diagrams.
