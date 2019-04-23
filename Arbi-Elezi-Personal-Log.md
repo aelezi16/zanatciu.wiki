@@ -3,7 +3,7 @@
 <li> Have build class-diagrams. </li>
 <li> Have made a rough outline of Component-Diagram </li>
 <li> Have used class-diagram for ERD, because the system will be in MongoDB </li>
-<li> <p>Have studied Real-Time communication between Front-End/Backend and Found three solutions:</p>
+<p>Have studied Real-Time communication between Front-End/Backend and Found three solutions:</p>
 <ul><div><p>
 <li> Long Polling </li>
 <li> Websockets with STOMP protocol </li>
