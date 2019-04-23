@@ -1,3 +1,6 @@
+<h1>Week7 => Dates: 15<sup>th</sup>April 2019 - 15<sup> th </sup> April 2019 </h1>
+<p>Studied for Exam: (Supposed to)</p>
+<hr>
 <h1>Week6 => Dates: 8<sup>th</sup>April 2019 - 15<sup> th </sup> April 2019 </h1>
 <div>
 <li> Have build class-diagrams. </li>
