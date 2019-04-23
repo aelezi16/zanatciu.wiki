@@ -1,4 +1,11 @@
 ***
+### Week 6   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
+
+Studied front end module structure
+Practiced in drow.io to build state, sequence and interaction overview diagrams.
+ 
+
+***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
 
 * First Meeting (Monday Morning)
