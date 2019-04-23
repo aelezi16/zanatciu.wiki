@@ -4,9 +4,11 @@
 <li> Have made a rough outline of Component-Diagram </li>
 <li> Have used class-diagram for ERD, because the system will be in MongoDB </li>
 <li> Have studied Real-Time communication between Front-End/Backend and Found three solutions:
+<div><p>
 <li> Long Polling </li>
 <li> Websockets with STOMP protocol </li>
 <li> Server-Sent-Events (Push Notifications) </li>
+</div></p>
 </li>
 <br><br>
 </div>
