@@ -1,6 +1,12 @@
 ***
 ### Week 8  =>   Dates   :  22<sup>st</sup> April 2019 - 28<sup>th</sup> April 2019
 
+First Meeting
+Today was the first meeting after midterms so we discussed about the diagrams that has not finished yet. I work with state and sequence diagram, a task that need to be finished by next week.
+
+Outside the Meeting
+Keep on practicing with android studio, and make some design similar to our application.
+
 ***
 ### Week 7   =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>th</sup> April 2019
 
@@ -9,9 +15,12 @@ Midterm week, no work done.
 ***
 ### Week 6   =>   Dates   :  8<sup>st</sup> April 2019 - 14<sup>th</sup> April 2019
 
-Studied front end module structure
-Practiced in drow.io to build state, sequence and interaction overview diagrams.
- 
+First Meeting
+* Studied front end module structure.
+* Practiced in drow.io to build state, sequence and interaction overview diagrams.
+
+Outside the Meeting
+Start learning the base of the android studio,and trying to learn how it work.
 
 ***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
