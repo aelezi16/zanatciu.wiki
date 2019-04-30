@@ -2,9 +2,11 @@
 ### Week 8  =>   Dates   :  22<sup>st</sup> April 2019 - 28<sup>th</sup> April 2019
 
 First Meeting
+
 Today was the first meeting after midterms so we discussed about the diagrams that has not finished yet. I work with state and sequence diagram, a task that need to be finished by next week.
 
 Outside the Meeting
+
 Keep on practicing with android studio, and make some design similar to our application.
 
 ***
