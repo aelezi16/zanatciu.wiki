@@ -22,6 +22,7 @@ First Meeting
 * Practiced in drow.io to build state, sequence and interaction overview diagrams.
 
 Outside the Meeting
+
 Start learning the base of the android studio,and trying to learn how it work.
 
 ***
