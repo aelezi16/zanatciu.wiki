@@ -1,3 +1,19 @@
+***
+# Week 8 => Dates : 22st April 2019 - 28th April 2019
+I start to work with android studio implementing some libraries that will be needed to finish the project.
+***
+# Week 7 => Dates : 15th April 2019 - 21th April 2019
+Midterm week 
+
+
+***
+# Week 6 => Dates : 8th April 2019 - 14th April 2019
+First Meeting:
+searched about xml new features design to be implemented in the project
+Outside the Meeting
+I test some of xml new features to see how it looks at android emulator.
+
+
 
 
 ***
