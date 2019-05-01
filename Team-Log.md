@@ -26,9 +26,9 @@ Midterm Week.
 
 Studied Real-Time communication between Front-End/Backend and Found three solutions:
 
-Long Polling
-Websockets with STOMP protocol
-Server-Sent-Events (Push Notifications)
+* Long Polling
+* Websockets with STOMP protocol
+* Server-Sent-Events (Push Notifications)
 
 ***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
