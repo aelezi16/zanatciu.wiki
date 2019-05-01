@@ -1,13 +1,21 @@
 ***
-### Week 8  =>   Dates   :  22<sup>st</sup> April 2019 - 28<sup>th</sup> April 2019
+### Week 9  =>   Dates   :  29<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
 
 ***
-### Week 7  =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>th</sup> April 2019
+### Week 8  =>   Dates   :  22<sup>nd</sup> April 2019 - 28<sup>th</sup> April 2019* 
+
+* Started coding on Android Studio
+* Formed the structure of the project as discussed in Week 5
+* Worked on Requirements Specification Documentation
+
+
+***
+### Week 7  =>   Dates   :  15<sup>th</sup> April 2019 - 21<sup>th</sup> April 2019
 Midterm Week.
 No work done.
 
 ***
-### Week 6   =>   Dates   :  8<sup>st</sup> April 2019 - 14<sup>th</sup> April 2019
+### Week 6   =>   Dates   :  8<sup>th</sup> April 2019 - 14<sup>th</sup> April 2019
 
 **First Meeting (Tuesday 10:30-12:15)-official**
 * Examined frontend module structure
