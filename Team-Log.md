@@ -2,77 +2,120 @@
 ## Work Progress
 
 ***
+### Week 9  =>   Dates   :  30<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
+
+
+***
+### Week 8  =>   Dates   :  22<sup>nd</sup> April 2019 - 28<sup>st</sup> April 2019
+Coding started on Front end and Back end.
+Android => library GSON implemented 
+           structure represented on week 5 is built and separation of duties will take place for week 9 in coding part
+           
+
+***
+### Week 7   =>   Dates   :  15<sup>st</sup> April 2019 - 21<sup>st</sup> April 2019
+No work done. 
+Midterm Week.
+
+***
+### Week 6   =>   Dates   :  8<sup>th</sup> April 2019 - 14<sup>th</sup> April 2019
+* Worked on UML diagrams
+* Examined Screen Compatibility for android devices.
+
+Studied Real-Time communication between Front-End/Backend and Found three solutions:
+
+Long Polling
+Websockets with STOMP protocol
+Server-Sent-Events (Push Notifications)
+
+***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
 
 
+* Related to major tasks we decided to build the structure on both client side and back end side by applying Domain Driven Design technique on modules of the app. Client Side Technically:
+                                    1. DTO(Data Transfer Object )                            
+                                    2. ViewModels
+ Major Module Element Structure=>   3. JsonBluePrintLayer
+                                    4. User Interface
+                                    5. Utilities
+
+                                                          1. Moduli kryesor "Kreu"
+ Major Modules Dividing the logic of the app client side=>2. Moduli Sherbimet e Mia  
+                                                          3. Moduli Punet e Mia
+                                                          4. Moduli Funksionalitete(Settings,Profile,Notification...
+                                                          5. Moduli Abonimet
+
+
+* Assigned tasks related to diagrams respectively:
+
+1.Activity Diagram Member Responsible => Gerild Pjetri
+
+2.Use Case Diagram Member Responsible => Gerild Pjetri
+
+3.Interaction Overview Diagram Member Responsible => Elisa Daka
+
+4.State Diagram Member Responsible => Elisa Daka
+
+5.Sequence Diagram Member Responsible => Elisa Daka
+
+6.Class Diagram Member Responsible => Albi Nikehasani
+
+7.Object Diagram Member Responsible => Denada Bufi
+
+8.Component Diagrams Member Responsible => Denada Bufi
+
+9.Deployment Diagrams Member Responsible => Gerild Pjetri
+
+10.Data Flow Diagrams Member Responsible => Arbi Elezi
+
+11.Collaboration Diagrams Member Responsible => Denada Bufi
+
+12.ER Diagrams Member Responsible => Arbi Elezi
+
+13.DB Schema Diagram Member Responsible => Arbi Elezi
+
+14.Timing Diagram Member Responsible => Albi Nikehasani
 
 ***
 ### Week 4   =>   Dates   :  25<sup>th</sup> March 2019 - 31<sup>st</sup> March 2019
 
 First Meeting
-* I offered a new meeting schedule which was accepted by the group : to meet 3 times in a week in order to increase the rhythm of the work.
+* New meeting schedule: to meet 3 times in a week in order to increase the rhythm of the work.
 
-* Learned about and actually have knowledge on platforms which can build native applications at the same time for both iOS and Android (Flutter framework,React Native) and discussed that knowledge with the group.
-
-* Assigned task for 1)sketches, 2)user requirements ,3)system requirements particularly to  (myself,Elisa,Albi)(Denada)(Arbi)
+* Sketches were drawn. 
 
 * Working to improve the github management by creating a branch for every body in the group so 5 branches and the master branch (together 6) which is handled by Arbi Elezi because he is the Chief Officer of the technical part and can resolve issues with the merge operation.
 
-Outside the Meeting 
-* I transferred my personal notes from my notebook to the wiki pages in github.
-* Research options menus for android and other menus aiming future use for the app.
-* Bought the A1-A2 papers in order to make a big sketch for the groups by hand so to have a clear vision on the work flow.
-* Made some of the drawings at the big project together with Elisa and Albi Nikehasani.
+Technically 
+* Researched security Spring Security
+* Decided on databases => PostgreSQL , MongoDB
+* Deciding that the backend will be split in several microservices(sso, transactional, logger)
 
 ***
 ### Week 3    =>   Dates   : 18<sup>th</sup> March 2019 - 24<sup>th</sup> March 2019
 
-First Meeting
 
-* Opened the github account.Accessed the github repository hosted in Arbi Elezi's account. Made my first commit regarding the first Meeting Report because we hadn't clearly started to apply the roles separated because as matter of fact as a task belongs to Elisa not to me. Did first tests on pushing and pulling different projects and our project too.
+* Everyone opened github account.
 
-* Due to conflicts inside the group and the decisions made to solve those conflicts my administrative role as a Work Progress Manager will be at the same time the role of the captain of the team.  
+* Due to conflicts inside the group and the decisions made to solve those conflicts  Work Progress Manager will hold at the same time the role of the captain of the team.  
 
-* Build the structure of recording our personal logs for every one in the team.
+* Everyone started recording personal logs by transferring notes into github wiki pages.
 
  
 Technically 
-* Build the modules for Android Client  in paper 
-  1. User Interface Controller Classes Module 
-  2. Tasks module
-  3. JSON Facade Layer Module
-  4. Utility Module
-  5. User Interfaces Module (Resource module)
+* Build the modules for Android Client 
 Still working on each module structure
+* Build a sample Spring Boot project
+
   
-
-
-
 
 ***
 
 ### Week 2     =>   Dates  :   11<sup>th</sup> March 2019 - 17<sup>th</sup> March 2019
 
-First Meeting
-* During the project idea section for the project I gave the idea to make a Hairdresser Shop Management Service.
-* Influenced the group decision to build the application on Android Platform.
-
-Second Meeting
-
-* Started designing the workflow of the application by sketching the first draft of the app's user interfaces together with the group.Here I gave assistance in critiquing and reshaping the approach to reach clients and specifically make a sketching directly in user perspective.
-
-
-Outside the Meetings
-* Made some simple careless sketching on A4 papers so to gather ideas discussed in the second meeting in a more organized way. 
-
-* Learned GitHub usage
-
-* Read some of the lecture slides assigned as a task for every body by the team captain but with no benefit in personal understanding.
-* Insisted in separation of the roles in an adaptable way regarding group capabilities autonomous of the roles given as guide by the Professor but studying those roles and implement them in our style of working.
-
-* Gave the idea to separate roles on administrative and technical roles and implement the idea in project management until the end of project.
-
-* Became a Work Progress Manager(Administrative Role) and understood that it is my duty to evaluate the rhythm of the project administratively and technically.  
+* Group members learned GitHub usage
+* Everyone read some of the lecture slides assigned as a task by the team captain.
+* Separation of the roles took place in administrative as well as technical manner.
 
 ***
 
