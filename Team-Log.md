@@ -36,7 +36,8 @@ Studied Real-Time communication between Front-End/Backend and Found three soluti
 
 * Related to major tasks we decided to build the structure on both client side and back end side by applying Domain Driven Design technique on modules of the app. Client Side Technically:
 
-  Major Module Element Structure=>   
+  Major Module Element Structure=> 
+  
                                      1. DTO(Data Transfer Object )                            
                                      2. ViewModels
                                      3. JsonBluePrintLayer
@@ -45,11 +46,11 @@ Studied Real-Time communication between Front-End/Backend and Found three soluti
 
  Major Modules Dividing the logic of the app client side=>
 
-                                                           1. Moduli kryesor "Kreu"
-                                                           2. Moduli Sherbimet e Mia  
-                                                           3. Moduli Punet e Mia
-                                                           4. Moduli Funksionalitete(Settings,Profile,Notification...
-                                                           5. Moduli Abonimet
+                                1. Moduli kryesor "Kreu"
+                                2. Moduli Sherbimet e Mia  
+                                3. Moduli Punet e Mia
+                                4. Moduli Funksionalitete(Settings,Profile,Notification...
+                                5. Moduli Abonimet
 
 
 
