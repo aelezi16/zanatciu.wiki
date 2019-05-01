@@ -42,6 +42,7 @@ Studied Real-Time communication between Front-End/Backend and Found three soluti
                                      3. JsonBluePrintLayer
                                      4. User Interface
                                      5. Utilities
+
  Major Modules Dividing the logic of the app client side=>
 
                                                            1. Moduli kryesor "Kreu"
