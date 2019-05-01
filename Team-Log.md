@@ -9,8 +9,9 @@
 ### Week 8  =>   Dates   :  22<sup>nd</sup> April 2019 - 28<sup>st</sup> April 2019
 Coding started on Front end and Back end.
 
-Android => library GSON implemented 
-           structure represented on week 5 is built and separation of duties will take place for week 9 in coding part
+Android => 
+* library GSON implemented 
+* structure represented on week 5 is built and separation of duties will take place for week 9 in coding part
            
 
 ***
