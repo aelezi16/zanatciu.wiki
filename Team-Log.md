@@ -2,7 +2,22 @@
 ## Work Progress
 
 ***
+### Week 10  =>   Dates   :  6<sup>th</sup> April 2019 - 12<sup>th</sup> May 2019
+
+
+***
 ### Week 9  =>   Dates   :  30<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
+
+* This week each individual of the team is provided with his own branch in order to make a clear presentation of each individual in the team.
+
+* Other branches maybe used for different features but the ones named with each individual name are the ones personally belonging to members of the team.
+
+* Both back-end coding and front-end coding has started an obviously the structure of the projects are initially uploaded in the remote repository of github.
+
+* Diagrams have finished but only half of them are uploaded in github
+
+* User Experience is finishing and worked on by Albi and Gerild
+
 
 
 ***
