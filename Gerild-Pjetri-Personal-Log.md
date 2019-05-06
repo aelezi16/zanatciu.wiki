@@ -6,6 +6,8 @@
 * Proposed the structure of 7 branches in git. Each branch for each team member and a branch for a tested Project. This structure will be effective while coding because it will show the contribution of each individual in a clear way.
 
 * Coded two of the modules in android 
+    1. Module "Kreu"
+    2. Module "Sherbimet e mia" 
  
 
 ***
