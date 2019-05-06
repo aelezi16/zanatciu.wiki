@@ -1,4 +1,28 @@
 ***
+### Week 9   =>   Dates   :  30<sup>st</sup> April 2019 - 5<sup>th</sup> May 2019
+
+Finished User Experience in Adobe Xd together with Gerild.
+Working on class diagrams together with Arbi.
+
+***
+### Week 8   =>   Dates   :  22<sup>nd</sup> April 2019 - 28<sup>th</sup> April 2019
+Still working with user experience in Adobe Xd.
+Still working with UML Diagrams  particularly Class Diagrams.
+
+Have studied a tutorial regarding resource directory for android in order to contribute for user interface in app development.
+
+***
+### Week 7   =>   Dates   :  8<sup>st</sup> April 2019 - 14<sup>th</sup> April 2019
+Midterm Week.
+
+***
+### Week 6   =>   Dates   :  8<sup>st</sup> April 2019 - 14<sup>th</sup> April 2019
+
+Worked on user experience in Adobe Xd and providing icons for usage in the platform
+
+Worked on diagrams that I was assigned particularly on class diagrams together with Arbi and Time diagram by myself.
+
+***
 ### Week 5   =>   Dates   :  1<sup>st</sup> April 2019 - 7<sup>th</sup> April 2019
 
 First Meeting (Monday Morning)
