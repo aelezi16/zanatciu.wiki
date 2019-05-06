@@ -1,6 +1,13 @@
 ***
 ### Week 9  =>   Dates   :  29<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
 
+* Worked on finalization of second draft about Requirements Specification.
+
+* Proposed the structure of 7 branches in git. Each branch for each team member and a branch for a tested Project. This structure will be effective while coding because it will show the contribution of each individual in a clear way.
+
+* Coded two of the modules in android 
+ 
+
 ***
 ### Week 8  =>   Dates   :  22<sup>nd</sup> April 2019 - 28<sup>th</sup> April 2019* 
 
