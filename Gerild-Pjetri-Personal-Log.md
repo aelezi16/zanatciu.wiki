@@ -75,9 +75,7 @@ No work done.
 
    12.ER Diagrams                    Member Responsible => Arbi Elezi
 
-   13.DFD Diagram              Member Responsible => Arbi Elezi
-
-   14.Timing Diagram                 Member Responsible => Albi Nikehasani
+   13.Timing Diagram                 Member Responsible => Albi Nikehasani
   
 **Outside the Meetings**
  
