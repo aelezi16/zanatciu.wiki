@@ -1,4 +1,15 @@
 ***
+### Week 10  =>   Dates   :  6<sup>th</sup> May 2019 - 12<sup>th</sup> May 2019
+
+***
+### Week 9  =>   Dates   :  29<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
+
+* Finished the diagrams and control them in details, but i did not push them in github.
+
+* Finished learning android studio, and make some practice.
+
+* And start work for front end of the app. 
+***
 ### Week 8  =>   Dates   :  22<sup>st</sup> April 2019 - 28<sup>th</sup> April 2019
 
 First Meeting
