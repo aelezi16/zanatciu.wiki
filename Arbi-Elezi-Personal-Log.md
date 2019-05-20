@@ -1,4 +1,4 @@
-<h1>Week11 => Dates: 13<sup>th</sup>May 2019 - 20<sup>th</sup> May 2019 </h1>
+<h1>Week11 => Dates: 14<sup>th</sup>May 2019 - 21<sup>th</sup> May 2019 </h1>
 <div>
 <ul>
 <li>Finding a way to implement Push Notifications without the help of third party resources</li>
@@ -7,7 +7,7 @@
 </ul>
 </div>
 <hr>
-<h1>Week10 => Dates: 6<sup>th</sup>May 2019 - 13<sup>th</sup> May 2019 </h1>
+<h1>Week10 => Dates: 7<sup>th</sup>May 2019 - 13<sup>th</sup> May 2019 </h1>
 <div>
 <ul>
 <li>Finished most of the domain libraries in the backend</li>
