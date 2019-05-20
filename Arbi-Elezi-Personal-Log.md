@@ -1,4 +1,13 @@
-<h1>Week9 => Dates: 29<sup>th</sup>April 2019 - 6<sup>th</sup> April 2019 </h1>
+<h1>Week10 => Dates: 7<sup>th</sup>April 2019 - 14<sup>th</sup> May 2019 </h1>
+<div>
+<ul>
+<li>Finished most of the domain libraries in the backend</li>
+<li>Only the Push Notifications  and the Authentication is left</li>
+<li>Started doing Class Diagrams</li>
+</ul>
+</div>
+<hr>
+<h1>Week9 => Dates: 29<sup>th</sup>April 2019 - 6<sup>th</sup> May 2019 </h1>
 <div>
 <li>Working with diagrams</li>
 <li>Started coding in Backend</li>
