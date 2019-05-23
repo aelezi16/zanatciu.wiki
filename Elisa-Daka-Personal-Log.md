@@ -1,6 +1,12 @@
+***
+### Week 12  =>   Dates   :  20<sup>th</sup> May 2019 - 26<sup>th</sup> May 2019
+
+***
+### Week 11  =>   Dates   :  13<sup>th</sup> May 2019 - 19<sup>th</sup> May 2019
 
 ***
 ### Week 10  =>   Dates   :  6<sup>th</sup> May 2019 - 12<sup>th</sup> May 2019
+This week i work for the suggestions that professor did for diagrams.
 
 ***
 ### Week 9  =>   Dates   :  29<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
