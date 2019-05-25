@@ -9,7 +9,7 @@
 
 * Opened Google Play Account to upload the app when finished (cost 25$)
 
-* Build segmented control toggle buttons for Kreu Interface === To do this library [info.hoang88:android-segments :1.0.6] was implemented in gradle.
+* Build segmented control toggle buttons for Kreu Interface === library [info.hoang88:android-segments :1.0.6] was implemented in gradle.
 
 * Build the search bar in Kreu module (Client Side) 
 
