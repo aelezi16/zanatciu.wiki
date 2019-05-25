@@ -1,5 +1,40 @@
 ***
+### Week 13  =>   Dates   :  27<sup>th</sup> May 2019 - 2<sup>nd</sup> June 2019
+
+
+***
+### Week 12  =>   Dates   :  20<sup>th</sup> May 2019 - 26<sup>th</sup> May 2019
+
+* Build custom list view in android to satisfy the needs to show list of jobs and services in the app.
+
+* Opened Google Play Account to upload the app when finished
+
+* Build segmented control toggle buttons for Kreu Interface === To do this library [info.hoang88:android-segments :1.0.6] was implemented in gradle.
+
+* Build the search bar in Kreu module (Client Side) 
+
+
+***
+### Week 11  =>   Dates   :  13<sup>th</sup> May 2019 - 19<sup>th</sup> May 2019
+
+* Worked on updating Requirements Specifications accordingly with Professor's advice.
+
+* Uploaded Android Client project on github . 
+
+* Built the folder structure in Client project.
+
+* Learned to use VCS(Version Control System) with android studio together with the team so we can have more professional ethics while working in parallel.
+
+* Worked on use case diagram and activity diagrams to correct design features respectively with Professor's advice. 
+
+***
 ### Week 10  =>   Dates   :  6<sup>th</sup> May 2019 - 12<sup>th</sup> May 2019
+
+* Worked on screenshots build in Adobe Xd particularly 10/19 screenshots . This work was together with Albi in order to make a clear design 
+
+* Build 4 initial interface layouts in android particularly login_interface.xml, regjistrim_interface.xml , rifito_interface.xml and kreu.xml 
+
+* Contributed in redefining diagrams before submission  
 
 ***
 ### Week 9  =>   Dates   :  29<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
