@@ -7,7 +7,7 @@
 
 * Build custom list view in android to satisfy the needs to show list of jobs and services in the app.
 
-* Opened Google Play Account to upload the app when finished
+* Opened Google Play Account to upload the app when finished (cost 25$)
 
 * Build segmented control toggle buttons for Kreu Interface === To do this library [info.hoang88:android-segments :1.0.6] was implemented in gradle.
 
