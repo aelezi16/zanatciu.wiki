@@ -1,3 +1,18 @@
+
+
+***
+# Week 11=>Dates : 13th May 2019 - 19th May 2019
+Learned with the team how to use VCS to commit directly the task finished from android studio to the git.
+Also I worked again about the rating.
+***
+# Week 10=> Dates : 6th May 2019 - 12th May 2019
+Finished the Diagrams .
+Start coding for rating system .Building for the moment the design and implemented the necessary libraries for the view.
+
+***
+# Week 9=> Dates : 29th April 2019 - 5th May 2019
+Worked on diagrams:Component and Collaboration Diagrams .
+Worked on layout design of the project.
 ***
 # Week 8 => Dates : 22st April 2019 - 28th April 2019
 I start to work with android studio implementing some libraries that will be needed to finish the project.
