@@ -1,4 +1,13 @@
-<h1>Week11 => Dates: 14<sup>th</sup>May 2019 - 21<sup>th</sup> May 2019 </h1>
+<h1>Week12 => Dates: 22<sup>nd</sup>May 2019 - 31<sup>st</sup> May 2019</h1>
+<div>
+<ul>
+<li>Added security to the backend</li>
+<li>Added cache to backend</li>
+<li>Added MailService to backend</li>
+</ul>
+</div>
+<hr>
+<h1>Week11 => Dates: 14<sup>th</sup>May 2019 - 21<sup>st</sup> May 2019 </h1>
 <div>
 <ul>
 <li>Finding a way to implement Push Notifications without the help of third party resources</li>
