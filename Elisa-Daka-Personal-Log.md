@@ -6,10 +6,10 @@
 * Uploaded 10th meeting report on git.
 * Work with 4 tasks for layouts which are:
 
-   1 Sherbimet e Mija
-   2 Shto Sherbimin
-   3 Punet e Mija
-   4 Shto Pune
+  * 1 Sherbimet e Mija
+  * 2 Shto Sherbimin
+  * 3 Punet e Mija
+  * 4 Shto Pune
 
 ***
 ### Week 11  =>   Dates   :  13<sup>th</sup> May 2019 - 19<sup>th</sup> May 2019
