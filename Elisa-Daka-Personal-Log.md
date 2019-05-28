@@ -1,12 +1,26 @@
 ***
+### Week 13  =>   Dates   :  27<sup>th</sup> May 2019 - 2<sup>nd</sup> Jun 2019
+
+***
 ### Week 12  =>   Dates   :  20<sup>th</sup> May 2019 - 26<sup>th</sup> May 2019
+* Uploaded 10th meeting report on git.
+* Work with 4 tasks for layouts which are:
+1 Sherbimet e Mija
+2 Shto Sherbimin
+3 Punet e Mija
+4 Shto Pune
 
 ***
 ### Week 11  =>   Dates   :  13<sup>th</sup> May 2019 - 19<sup>th</sup> May 2019
+* Uploaded 9th meeting report on git
+* Worked for the suggestions that professor did for state and sequence diagrams, make some changes and uploaded them on git.
+* Start work for some layouts of the project.
 
 ***
 ### Week 10  =>   Dates   :  6<sup>th</sup> May 2019 - 12<sup>th</sup> May 2019
-This week i work for the suggestions that professor did for diagrams.
+* Make some practice in Adobe xd. 
+* Uploaded 8th meeting report on git.
+* Also start work in my branch in order to make contribution clear.
 
 ***
 ### Week 9  =>   Dates   :  29<sup>th</sup> April 2019 - 5<sup>th</sup> May 2019
@@ -37,7 +51,7 @@ Midterm week, no work done.
 
 First Meeting
 * Studied front end module structure.
-* Practiced in drow.io to build state, sequence and interaction overview diagrams.
+* Practiced in draw.io to build state, sequence and interaction overview diagrams.
 
 Outside the Meeting
 
