@@ -1,3 +1,20 @@
+<h1>Week14 => Dates 04<sup>th</sup>June 2019 - 07<sup>th</sup> June 2019</h1>
+<div>
+<ul>
+<li>Added notification functionality</li>
+<li>Changed dto-s to meet Frontend needs</li>
+</ul>
+</div>
+<hr>
+<h1>Week13 => Dates: 31<sup>st</sup>May 2019 - 04<sup>th</sup> June 2019</h1>
+<div>
+<ul>
+<li>Completed authentication</li>
+<li>Completed password reset via email</li>
+<li>Improved token-cache</li>
+</ul>
+</div>
+<hr>
 <h1>Week12 => Dates: 22<sup>nd</sup>May 2019 - 31<sup>st</sup> May 2019</h1>
 <div>
 <ul>
