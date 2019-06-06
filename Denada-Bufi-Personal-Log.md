@@ -1,4 +1,9 @@
-
+***
+# Week 13 => Dates : 27th May 2019 - 2nd June 2019
+Finished withe navigation drawer menu.
+***
+# Week 12 => Dates : 20th May 2019 - 26th May 2019
+Create navigation drawer menu xml and code.
 
 ***
 # Week 11=>Dates : 13th May 2019 - 19th May 2019
