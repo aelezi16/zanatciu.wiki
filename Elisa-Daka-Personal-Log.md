@@ -1,6 +1,6 @@
 ***
 ### Week 14  =>   Dates   :  3<sup>rd</sup> May 2019 - 7<sup>th</sup> Jun 2019
-*Project Presentation
+* Project Presentation
 ***
 ### Week 13  =>   Dates   :  27<sup>th</sup> May 2019 - 2<sup>nd</sup> Jun 2019
 * Uploaded 11th meeting report on git.
