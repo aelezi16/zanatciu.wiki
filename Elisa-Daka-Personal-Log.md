@@ -1,6 +1,11 @@
 ***
+### Week 14  =>   Dates   :  3<sup>rd</sup> May 2019 - 7<sup>th</sup> Jun 2019
+*Project Presentation
+***
 ### Week 13  =>   Dates   :  27<sup>th</sup> May 2019 - 2<sup>nd</sup> Jun 2019
-
+* Uploaded 11th meeting report on git.
+* Work and discussed with Gerild,Denada and Albi about some of modules and interfaces for the front end part.
+* Completed the Personal Submission for evaluation of Team Members and Team Leader.
 ***
 ### Week 12  =>   Dates   :  20<sup>th</sup> May 2019 - 26<sup>th</sup> May 2019
 * Uploaded 10th meeting report on git.
